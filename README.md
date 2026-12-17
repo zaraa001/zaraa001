@@ -13,7 +13,7 @@ I turn messy processes into clear systems: I analyze requirements, design workfl
 | --- | --- | --- | --- |
 | [SRM-Audit](https://github.com/zaraa001/Audit_Risk_Management) | Cybersecurity GRC & audit platform based on NIST CSF and OWASP Top 10, with AI-generated reports | Frontend Developer & System Analyst | PHP, MySQL, Bootstrap, Chart.js, Gemini API |
 | [HealthXBot](https://github.com/zaraa001/HealthXBot) | AI healthcare chatbot with face-recognition login | System Analyst & Project Coordinator | Flutter, Firebase |
-| ScholarzPath | Searchable scholarship platform with application tracking | Project Manager, System Analyst & Backend Developer | [FILL] |
+| ScholarzPath | Searchable scholarship platform with application tracking | Project Manager, System Analyst & Backend Developer |  |
 
 ### Tools
 `Python` `SQL/MySQL` `PHP/Laravel` `JavaScript` `Flutter` `Firebase` `Supabase` `UML` `ERD` `Jira` `Notion` `Google Workspace`
